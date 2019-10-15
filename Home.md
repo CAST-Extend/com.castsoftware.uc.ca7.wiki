@@ -118,3 +118,6 @@ none
 ## Version 1.0.0 Release Notes
 * Initial version
 
+## Version 1.0.1 Release Notes
+* Same content, plugin.nuspec modified to provide better URLs from CAST Extend portals.    
+
