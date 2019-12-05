@@ -104,7 +104,7 @@ located in Log Root Directory subfolder with name Run_Analysis_only_NNN or Take_
 ## List of custom objects
 | icon       | object type id  | object type     | Comment                                                         | 
 | -----------|:----------------|:----------------|:----------------------------------------------------------------|
-|            | 2114006         | CA7 Section     |  bla                                                            |
+| ![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca7/master/CA7Section.ICO)| 2114006         | CA7 Section     |  bla                                                            |
 |            | 2114007         | CA7 Job         |  bla                                                            |
 |            | 2114008         | CA7 Referred Job|  bla                                                            |
 
