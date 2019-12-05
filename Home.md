@@ -83,13 +83,13 @@ located in Log Root Directory subfolder with name Run_Analysis_only_NNN or Take_
 
 Watch for any parsing error, TraceBack, etc...     
 Watch also for the final statistics displayed at end of log from report code:      
-`        log.info("CA7 Analysis Completed")`
-        `log.info("Statistics")`
-        `log.info("----------")`
-        `log.info("Jobs: %d" % len(self.jobs))`
-        `log.info("Referred Jobs: %d" % len(self.referredJobs))`
-        `log.info("Sections: %d" % len(self.sections))`
-        `log.info("Links: %d" % len(self.links))`
+`        log.info("CA7 Analysis Completed")`    
+        `log.info("Statistics")`     
+        `log.info("----------")`     
+        `log.info("Jobs: %d" % len(self.jobs))`     
+        `log.info("Referred Jobs: %d" % len(self.referredJobs))`     
+        `log.info("Sections: %d" % len(self.sections))`     
+        `log.info("Links: %d" % len(self.links))`     
 
   
 ** End Application log     
