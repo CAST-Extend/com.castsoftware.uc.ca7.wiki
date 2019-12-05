@@ -57,7 +57,11 @@ TOBE
 
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
-none.        
+Get the CA_7 files delivered in ASCII or UTF-8 format.     
+Make sure to have the .ca7 file extension.    
+These files msut have the following sections :    
+       
+
 Perform a normal Mainframe Analyzers analysis for the JCL part.
 + Add a custom AU for CA7 source code.     
 
@@ -74,7 +78,23 @@ Create manually a custom Analysis Unit, of type Universal Analyzer, for CA7 lang
 As for any analysis, the following checks must be performed in order to ensure correct results:       
 * Check the logs described below:
 
-TOBE
+** Universal Analyzer analysis unit log     
+located in Log Root Directory subfolder with name Run_Analysis_only_NNN or Take_a_snapshot_of_NNN. Log file name CA7_36335-20191119-183608.castlog.   
+
+Watch for any parsing error, TraceBack, etc...     
+Watch also for the final statistics displayed at end of log from report code:      
+`        log.info("CA7 Analysis Completed")`
+        `log.info("Statistics")`
+        `log.info("----------")`
+        `log.info("Jobs: %d" % len(self.jobs))`
+        `log.info("Referred Jobs: %d" % len(self.referredJobs))`
+        `log.info("Sections: %d" % len(self.sections))`
+        `log.info("Links: %d" % len(self.links))`
+
+  
+** End Application log     
+located in Log Root Directory subfolder with name Run_Analysis_only_NNN or Take_a_snapshot_of_NNN. Log file named ApplicationExtensions-20191119-183605.castlog 
+
 
 
 <a name="expect"></a>
@@ -82,15 +102,23 @@ TOBE
 
 <a name="objects"></a>
 ## List of custom objects
-| icon       | object type id | object type     | Comment                                                         | 
+| icon       | object type id  | object type     | Comment                                                         | 
 | -----------|:----------------|:----------------|:----------------------------------------------------------------|
-| 1          | 2   |  3|  bla                                                |
+|            | 2114006         | CA7 Section     |  bla                                                            |
+|            | 2114007         | CA7 Job         |  bla                                                            |
+|            | 2114008         | CA7 Referred Job|  bla                                                            |
+
 
 <a name="links"></a>
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| matchlink        | COBOL Program  |  PLIMainProcedure |  bla                                                |
+| callLink        | CA7 Job         |  CA7 Referred Job|  bla                                                |
+| referLink       | CA7 Job         |  CA7 Referred Job|  bla                                                |
+| fireLink        | CA7 Job         |  CA7 Referred Job|  bla                                                |
+| monitorLink     | CA7 Job         |  CA7 Referred Job|  bla                                                |
+| callLink        | CA7 Job       |  Mainframe JCL Job |  for any existing JCL job analyzed by Mainframe Analyzers     |                        
+| callLink        | CA7 Job       |  Mainframe JCL Job |  Missing JCL job created when not found in Mainframe job results|
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
