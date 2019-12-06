@@ -16,6 +16,7 @@ The extension is published under GNU LGPL v3 open source license
    - [List of custom objects](#objects)
    - [List of links between custom objects](#links)
    - [Sample graphical view in Enlighten](#graphical)
+   - [Sample screen-shot from Imaging System](#imaging)
    - [List of quality rules](#rules)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
