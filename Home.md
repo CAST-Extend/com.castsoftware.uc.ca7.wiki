@@ -129,7 +129,12 @@ Check if the count for each object type is as expected.
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
 
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca7/master/CA7_Enlighten_GV.png)
 
+<a name="imaging"></a>
+## Sample screen-shot from Imaging System
+
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca7/master/CA7_Imaging_System.png)
 
 <a name="rules"></a>
 ## List of quality rules
