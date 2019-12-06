@@ -60,15 +60,15 @@ TOBE
 Get the CA_7 files delivered in ASCII or UTF-8 format.     
 Make sure to have the .ca7 file extension.    
 The files are the **output** of the **LJOB command**. See reference documentation on [LJOB command](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-mainframe-software/automation/ca-workload-automation-ca-7-edition/11-3/using/commands/command-descriptions/ljob-command.html).
-These files msut have the following sections :    
+These files must have the following sections :    
 * 	Line 4:   JOB    ----JCL----   SYSTEM  USR MAIN PROSE  SCHED  --NUMBER OF-   LAST-RUN   
 * 	Line 9:        --------------------------- JOB INFORMATION ---------------------------  
 * 	Line 23:   ----------------- TRIGGERED BY JOBS/DATASETS/NETWORKS ------------------ 
 * 	Line 26:   --------------------------- TRIGGERED JOBS ----------------------------  
 * 	Line 32:   --------------------------- SUCCESSOR JOBS ----------------------------  
 
-Perform a normal Mainframe Analyzers analysis for the JCL part.
-+ Add a custom AU for CA7 source code.     
+* Perform a normal Mainframe Analyzers analysis for the JCL part.
+* Add a custom Universal Analyzer Analysis Unit for CA7 source code.     
 
 <a name="Analysis"></a>
 ## Analysis processing
@@ -100,7 +100,8 @@ Watch also for the final statistics displayed at end of log from report code:
 ** End Application log     
 located in Log Root Directory subfolder with name Run_Analysis_only_NNN or Take_a_snapshot_of_NNN. Log file named ApplicationExtensions-20191119-183605.castlog 
 
-
+* Check the Universal Analysis Unit content from CMS (right-click) Excute / View analysis unit content      
+Check if the count for each object type is as expected.     
 
 <a name="expect"></a>
 # What results can you expect?
