@@ -161,3 +161,6 @@ none
 ## Version 1.0.1 Release Notes
 * Same content, plugin.nuspec modified to provide better URLs from CAST Extend portals.    
 
+## Version 1.0.2 Release Notes
+* added discoverer   
+
