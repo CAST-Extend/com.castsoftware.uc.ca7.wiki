@@ -163,4 +163,5 @@ none
 
 ## Version 1.0.2 Release Notes
 * added discoverer   
-
+## Version 1.0.3 Release Notes
+* added Linux compatibility
