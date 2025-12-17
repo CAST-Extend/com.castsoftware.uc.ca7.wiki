@@ -165,3 +165,5 @@ none
 * added discoverer   
 ## Version 1.0.3 Release Notes
 * added Linux compatibility
+## Version 1.0.4 Release Notes
+* fixed bug
