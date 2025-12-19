@@ -167,3 +167,5 @@ none
 * added Linux compatibility
 ## Version 1.0.4 Release Notes
 * fixed bug
+## Version 1.0.5 Release Notes
+* fixed bug
